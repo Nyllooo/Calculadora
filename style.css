@@ -1,0 +1,91 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+
+.fundo {
+     background: url('') center no-repeat;
+     background-size: cover;
+     height: 100vh;
+     color: #ffffff;
+
+     display: grid;
+     place-items: center;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.fundo h1 {
+     position: absolute;
+     top: 5%;
+}
+
+.Calculadora {
+     background: #252321c7;
+     padding: 1rem;
+     margin: 1rem auto 5.rem;
+     border-radius: 10px;
+     text-align: center;
+}
+
+#resultado {
+     background: #4609099a;
+     color: black;
+     text-align: right;
+     padding: 5px 1.1143;
+     width: 14rem;
+     margin: 1rem auto .4rem;
+     border-radius: 10px;
+     font-size: 1.6rem;
+     height: 48px;
+     overflow: hidden;
+     letter-spacing: 3px;
+}
+
+.glow {
+     border-color: #ff0000;
+     box-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000;
+     transform: scale(1.0);
+}
+
+table {
+     margin: auto;
+}
+
+button {
+     background-color: #000000;
+     color: #ff6600;
+     width: 3rem;
+     height: 3rem;
+     font-size: 1.25rem;
+     cursor: pointer;
+     margin: 3px;
+     border-radius: 10px;
+     box-shadow: 2px 2px #000;
+     border: 2px solid #ff0000;
+
+     transition: box-shadow 0.3s ease-in-out, color 0.3s ease-in-out border-color 0.3s ease-in-out;
+}
+
+button:active {
+     font-size: 1rem;
+     box-shadow: inset 2px 2px #000;
+     width: 2.8rem;
+     height: 2.8rem;
+}
+
+button:hover {
+     box-shadow: 0 0 15px 5px #ff0000;
+     text-shadow: 0 0 5px #ff0000;
+     border-color: #ff0000;
+     color: #fff;
+}
+
+img {
+     position: absolute;
+     height: 100vh;
+     width: 100%;
+     object-fit: cover;
+     object-position: center;
+     z-index: -1;
+}
